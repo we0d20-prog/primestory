@@ -1,0 +1,25 @@
+if ($(this).length) {
+  $(this).each(function () {
+    var showPopup = function () {
+      $.magnificPopup.open({
+        items: { src: "#kalles-section-ship_to_popup .popup_ship_to_wrap" },
+        type: "inline",
+        removalDelay: 500, //delay removal by X to allow out-animation
+        tClose: "Close (Esc)",
+        callbacks: {
+          beforeOpen: function () {},
+          open: function () {
+            // Will fire when this exact popup is opened
+            // this - is Magnific Popup object
+          },
+          close: function () {},
+        },
+      });
+    };
+
+    $(".kalles_open_video").on("click", function (e) {
+      e.preventDefault();
+      showPopup();
+    });
+  });
+}
